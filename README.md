@@ -2,6 +2,8 @@
 
 A full-stack task management system with a unified RESTful API that can switch between `MariaDB`, `PostgreSQL`, and `MongoDB` without changing business logic.
 
+> 基於實驗測試的專案，該專案基本目的在於測試跟驗證。
+
 ## Features
 
 - Unified Flask API (`/api/tasks`) with full CRUD
